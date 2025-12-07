@@ -1,15 +1,20 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Stylish Article
+% Stylish Article (Japanese Edition)
 % LaTeX Template
-% Version 2.2 (2020-10-22)
+% Version 1.0 (2025-12-07)
 %
-% This template has been downloaded from:
+% Based on the original SelfArx template from:
 % http://www.LaTeXTemplates.com
 %
 % Original author:
 % Mathias Legrand (legrand.mathias@gmail.com) 
 % With extensive modifications by:
 % Vel (vel@latextemplates.com)
+%
+% Japanese adaptation (2025):
+% Yuji Takenoshita (yuji.Takenoshita@gmail.com)
+% - Use Japanese text with jplipsum
+% - Use biblatex-japanese for multi-lingual bibliography
 %
 % License:
 % CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
@@ -20,11 +25,13 @@
 %	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
 %----------------------------------------------------------------------------------------
 
-\documentclass[fleqn,10pt]{SelfArx} % Document font size and equations flushed left
+\documentclass[fleqn,10pt]{SelfArxJa} % Document font size and equations flushed left
 
-\usepackage[english]{babel} % Specify a different language here - english by default
+\usepackage[french,english,japanese]{babel} % Specify a different language here - english by default
 
 \usepackage{lipsum} % Required to insert dummy text. To be removed otherwise
+
+\usepackage{bxjalipsum} % Required to insert dummy text. To be removed otherwise
 
 %----------------------------------------------------------------------------------------
 %	COLUMNS
@@ -45,6 +52,7 @@
 %----------------------------------------------------------------------------------------
 
 \usepackage{hyperref} % Required for hyperlinks
+\urlstyle{same}
 
 \hypersetup{
 	hidelinks,
@@ -57,6 +65,21 @@
 	pdftitle={Title},
 	pdfauthor={Author},
 }
+
+%----------------------------------------------------------------------------------------
+%       Biblatex Configuration
+%----------------------------------------------------------------------------------------
+
+\usepackage[
+ style=authoryear-comp,
+ backend=biber,
+ giveninits=true,
+ isbn=false,
+ url=false,
+ maxcitenames=2,
+ maxbibnames=99
+ ]{biblatex-japanese}
+\addbibresource{sample.bib}
 
 %----------------------------------------------------------------------------------------
 %	ARTICLE INFORMATION
@@ -75,11 +98,18 @@
 \Keywords{Keyword1 --- Keyword2 --- Keyword3} % Keywords - if you don't want any simply remove all the text between the curly brackets
 \newcommand{\keywordname}{Keywords} % Defines the keywords heading name
 
+\addto\captionsjapanese{%
+  \renewcommand{\abstractname}{要約}%
+  \renewcommand{\refname}{引用文献}%
+}
+
+
 %----------------------------------------------------------------------------------------
 %	ABSTRACT
 %----------------------------------------------------------------------------------------
 
-\Abstract{Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, nonummy eget, consectetuer id, vulputate a, magna. Donec vehicula augue eu neque. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris ut leo. Cras viverra metus rhoncus sem. Nulla et lectus vestibulum urna fringilla ultrices. Phasellus eu tellus sit amet tortor gravida placerat. Integer sapien est, iaculis in, pretium quis, viverra ac, nunc. Praesent eget sem vel leo ultrices bibendum. Aenean faucibus. Morbi dolor nulla, malesuada eu, pulvinar at, mollis ac, nulla. Curabitur auctor semper nulla. Donec varius orci eget risus. Duis nibh mi, congue eu, accumsan eleifend, sagittis quis, diam. Duis eget orci sit amet orci dignissim rutrum.}
+\Abstract{青い雲が光の端をなぞるころ、街のざわめきは見えない階段を降りていく。誰も知らない約束が風の隙間に沈み、紙片のような記憶が灯の奥でゆれる。線路のように続く時間の影は、まだ名もない午後をそっと包み、指の先で夢の輪郭を探している。声を持たない鳥が空の下で瞬き、季節を忘れた花びらが水面を漂う。数え切れない瞬間が一つの息に重なり、やがて遠くで鳴る鐘が静かな空気を揺らす。その響きの中で、言葉は形を失い、記憶の波がひとつまたひとつと生まれて消えていく。}
+
 
 %----------------------------------------------------------------------------------------
 
@@ -99,8 +129,8 @@
 
 \addcontentsline{toc}{section}{Introduction} % Adds this section to the table of contents
 
-\lipsum[1-3] % Dummy text
- and some mathematics $\cos\pi=-1$ and $\alpha$ in the text\footnote{And some mathematics $\cos\pi=-1$ and $\alpha$ in the text.}.
+\jalipsum[1-3]{wagahai} % Dummy text
+ そして、テキスト中に $\cos\pi=-1$ とか $\alpha$ などの数式をいれます\footnote{そして、テキスト中に $\cos\pi=-1$ とか $\alpha$ などの数式をいれます。}。
 
 %------------------------------------------------
 
@@ -108,18 +138,18 @@
 
 \begin{figure*}[ht]\centering % Using \begin{figure*} makes the figure take up the entire width of the page
 	\includegraphics[width=\linewidth]{view}
-	\caption{Wide Picture}
+	\caption{段組をまたぐ図}
 	\label{fig:view}
 \end{figure*}
 
-\lipsum[4] % Dummy text
+\jalipsum[4]{wagahai} % Dummy text
 
 \begin{equation}
 	\cos^3 \theta =\frac{1}{4}\cos\theta+\frac{3}{4}\cos 3\theta
 	\label{eq:refname2}
 \end{equation}
 
-\lipsum[5] % Dummy text
+\jalipsum[5]{wagahai} % Dummy text
 
 \begin{enumerate}[noitemsep] % [noitemsep] removes whitespace between the items for a compact look
 	\item First item in a list
@@ -129,32 +159,32 @@
 
 \subsection{Subsection}
 
-\lipsum[6] % Dummy text
+\jalipsum[6]{wagahai} % Dummy text
 
-\paragraph{Paragraph} \lipsum[7] % Dummy text
-\paragraph{Paragraph} \lipsum[8] % Dummy text
+\paragraph{Paragraph} \jalipsum[7]{wagahai} % Dummy text
+\paragraph{Paragraph} \jalipsum[8]{wagahai} % Dummy text
 
 \subsection{Subsection}
 
-\lipsum[9] % Dummy text
+\jalipsum[9]{wagahai} % Dummy text
 
 \begin{figure}[ht]\centering
 	\includegraphics[width=\linewidth]{results}
-	\caption{In-text Picture}
+	\caption{段組のなかの図}
 	\label{fig:results}
 \end{figure}
 
-Reference to Figure \ref{fig:results}.
+図\ref{fig:results}を参照します。
 
 %------------------------------------------------
 
 \section{Results and Discussion}
 
-\lipsum[10] % Dummy text
+\jalipsum[10]{wagahai} % Dummy text
 
 \subsection{Subsection}
 
-\lipsum[11] % Dummy text
+\jalipsum[11]{wagahai} % Dummy text
 
 \begin{table}[hbt]
 	\caption{Table of Grades}
@@ -174,7 +204,7 @@ Reference to Figure \ref{fig:results}.
 
 \subsubsection{Subsubsection}
 
-\lipsum[12] % Dummy text
+\jalipsum[12]{wagahai} % Dummy text
 
 \begin{description}
 	\item[Word] Definition
@@ -184,7 +214,7 @@ Reference to Figure \ref{fig:results}.
 
 \subsubsection{Subsubsection}
 
-\lipsum[13] % Dummy text
+\jalipsum[13]{wagahai} % Dummy text
 
 \begin{itemize}[noitemsep] % [noitemsep] removes whitespace between the items for a compact look
 	\item First item in a list
@@ -194,11 +224,11 @@ Reference to Figure \ref{fig:results}.
 
 \subsubsection{Subsubsection}
 
-\lipsum[14] % Dummy text
+\jalipsum[14]{wagahai} % Dummy text
 
 \subsection{Subsection}
 
-\lipsum[15-23] % Dummy text
+\jalipsum[15-23]{wagahai} % Dummy text
 
 %------------------------------------------------
 
@@ -207,15 +237,16 @@ Reference to Figure \ref{fig:results}.
 
 \addcontentsline{toc}{section}{Acknowledgments} % Adds this section to the table of contents
 
-So long and thanks for all the fish \cite{Figueredo:2009dg, Smith:2012qr}.
+すべての魚たちに感謝 \parencite{Figueredo:2009dg, Smith:2012qr, 日本:2025ab}。
 
 %----------------------------------------------------------------------------------------
 %	REFERENCE LIST
 %----------------------------------------------------------------------------------------
 
 \phantomsection
-\bibliographystyle{unsrt}
-\bibliography{sample.bib}
+% \bibliographystyle{unsrt}
+% \bibliography{sample.bib}
+\printbibliography
 
 %----------------------------------------------------------------------------------------
 

@@ -1,15 +1,24 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Stylish Article
+% Stylish Article (Japanese Edition)
 % Class File
-% Version 2.2 (2020-10-22)
+% Version 1.0 (2025-12-07)
 %
-% This template has been downloaded from:
+% Based on SelfArx template from:
 % http://www.LaTeXTemplates.com
 %
 % Original author:
 % Mathias Legrand (legrand.mathias@gmail.com)
 % With extensive modifications by:
 % Vel (vel@latextemplates.com)
+%
+% Japanese adaptation:
+% Yuji Takenoshita (yuji.takenoshita@gmail.com)
+%
+% Changes for Japanese edition:
+% - Base class changed to ltjsarticle
+% - LuaLaTeX font configuration (Palatino + Hiragino ProN)
+% - A4 paper size
+% - Removed inputenc, times, mathptmx packages
 %
 % License:
 % CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
@@ -21,12 +30,12 @@
 %----------------------------------------------------------------------------------------
 
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{SelfArx}[22/10/2020, v2.2]
+\ProvidesClass{SelfArxJa}[07/12/2025, v1.0]
 
-\DeclareOption*{\PassOptionsToClass{\CurrentOption}{article}} % Pass through any options to the base class
+\DeclareOption*{\PassOptionsToClass{\CurrentOption}{ltjsarticle}} % Pass through any options to the base class
 \ProcessOptions\relax % Process given options
 
-\LoadClass{article} % Load the base class
+\LoadClass{ltjsarticle} % Load the base class
 
 %----------------------------------------------------------------------------------------
 %	REQUIRED PACKAGES AND DOCUMENT CONFIGURATIONS
@@ -49,9 +58,16 @@
 %	FONTS
 %----------------------------------------------------------------------------------------
 
-\RequirePackage[utf8]{inputenc}
-\RequirePackage{times} % Loads the Times Roman Fonts
-\RequirePackage{mathptmx} % Loads the Times Roman Math Fonts
+\RequirePackage{fontspec}
+\RequirePackage{unicode-math}
+
+\setmainfont{TeX Gyre Pagella} 
+\setsansfont{TeX Gyre Heros}   
+\setmonofont{TeX Gyre Cursor}  
+\setmathfont{TeX Gyre Pagella Math} % Palatino数式フォント
+
+% Japanese fonts
+\RequirePackage[deluxe, hiragino-pron]{luatexja-preset}
 
 %----------------------------------------------------------------------------------------
 %	MARGINS
@@ -63,7 +79,7 @@
 	top=2.25cm,
 	bottom=2.25cm,
 	headheight=11pt,
-	letterpaper,
+	a4paper,
 ]{geometry}
 
 %----------------------------------------------------------------------------------------

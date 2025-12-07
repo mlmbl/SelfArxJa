@@ -1,0 +1,24 @@
+* SelfArxJa
+雑誌論文っぽいスタイリッシュなレイアウトで日本語の論文原稿を出力する LaTeX クラス
+
+LaTeX templates にある [[https://www.latextemplates.com/template/stylish-article][Stylish Article]] をもとに、ltjsarticle を親クラスとし、用紙を letter size から A4サイズに変更するなど、日本語の article の出力に対応しました。
+
+
+** インストール
+- 必要条件
+  - lualatex + biblatex (biber)
+  - [[https://github.com/kmaed/biblatex-japanese][biblatex-japanese]] パッケージ (日本語文献の出力)
+- このリポジトリをクローンまたはダウンロードして使ってください。
+
+
+*** biblatex-japanese利用時の注意
+- そのままだと、複数著者がいる場合の和文著者名の区切りが全角コンマなので、 =japanese-lbx= に以下の修正を加えました。
+   
+
+#+NAME: biblatex-japanese-modification
+#+BEGIN_SRC
+  japanese-name-delimiter = {{\addspace・\addspace}{\addspace・\addspace}}, 
+#+END_SRC
+
+** License
+- CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
