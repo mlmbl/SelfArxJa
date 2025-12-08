@@ -1,0 +1,151 @@
+# -*- mode: org; eval: (setq-local org-latex-hyperref-template nil) -*-
+# ---------------------------------------------------------------------
+# Stylish Article (Japanese Edition)
+# org template
+# Version 1.0 (2025-12-08)
+#
+# Original Author:
+# Yuji Takenoshita (yuji.takenoshita@mail.com)
+# 
+# License:
+# CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+# ----------------------------------------------------------------------
+#+SETUPFILE: ./SelfArxSetup.org
+
+#+OPTIONS: toc:3 tex:t
+
+#+LATEX_HEADER: \usepackage{bxjalipsum} 
+
+#+LATEX_HEADER: \JournalInfo{日本語論文誌, Vol. 20, No. 1, 1-5, 2025} 
+#+LATEX_HEADER: \Archive{追加の記載事項} 
+
+#+LATEX_HEADER: \ShortTitle{短縮表題}
+#+LATEX_HEADER: \Authors{山田太郎\textsuperscript{1}*, 山田花子\textsuperscript{2}} 
+#+LATEX_HEADER: \affiliation{\textsuperscript{1}\textit{某大学某学部某学科}} 
+#+LATEX_HEADER: \affiliation{\textsuperscript{2}\textit{某大学某学部某学科}} 
+#+LATEX_HEADER: \affiliation{*\textbf{Corresponding author}: yamada@tarou.ac.jp}
+#+LATEX_HEADER: \Keywords{Keyword1; Keyword2; Keyword3}
+#+KEYWORDS: Keyword1; Keyword2; Keyword3
+#+BIBLIOGRAPHY: ./sample.bib
+
+#+TITLE: 論文のタイトル
+#+AUTHOR: 山田太郎・山田花子
+
+#+LATEX_HEADER: \Abstract{青い雲が光の端をなぞるころ、街のざわめきは見えない階段を降りていく。誰も知らない約束が風の隙間に沈み、紙片のような記憶が灯の奥でゆれる。線路のように続く時間の影は、まだ名もない午後をそっと包み、指の先で夢の輪郭を探している。声を持たない鳥が空の下で瞬き、季節を忘れた花びらが水面を漂う。数え切れない瞬間が一つの息に重なり、やがて遠くで鳴る鐘が静かな空気を揺らす。その響きの中で、言葉は形を失い、記憶の波がひとつまたひとつと生まれて消えていく。}
+
+#+LATEX: \thispagestyle{empty} 
+
+* はじめに
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+#+LATEX: \addcontentsline{toc}{section}{はじめに}
+
+#+LATEX: \jalipsum[1-3]{wagahai}
+
+そして、テキスト中に $\cos\pi=-1$ とか $\alpha$ などの数式をいれます[fn::そして、テキスト中に $\cos\pi=-1$ とか $\alpha$ などの数式をいれます。]。
+
+
+* 方法
+
+#+NAME: fig:view
+#+ATTR_LATEX: :float multicolumn :width \linewidth
+#+CAPTION: 段組をまたぐ図
+[[file:Figures/view.jpg]]
+
+#+LATEX: \jalipsum[4]{wagahai} 
+
+\[
+\cos^3 \theta =\frac{1}{4}\cos\theta+\frac{3}{4}\cos 3\theta
+\label{eq:refname2}
+\]
+
+#+LATEX: \jalipsum[5]{wagahai}
+
+#+ATTR_LATEX: :options [noitemsep]
+- リスト中の項目1
+- リスト中の項目2
+- リスト中の項目3
+   
+** サブセクション
+
+#+LATEX: \jalipsum[6]{wagahai}
+
+**** 段落
+
+#+LATEX: \jalipsum[7]{wagahai}
+
+**** 段落
+
+#+LATEX: \jalipsum[8]{wagahai}
+
+** サブセクション
+
+#+LATEX: \jalipsum[9]{wagahai}
+
+#+NAME: fig:results
+#+ATTR_LATEX: :width \linewidth
+#+CAPTION: 段組の中の図
+[[file:Figures/results.pdf]]
+
+
+図[[fig:results]]を参照せよ。
+
+
+* 結果と考察
+
+#+LATEX: \jalipsum[10]{wagahai}
+
+** サブセクション
+
+#+LATEX: \jalipsum[11]{wagahai}
+
+#+NAME: tbl:grade
+#+ATTR_LATEX: :booktabs t :placement [hbt]
+#+CAPTION: 成績表
+| 姓   | 名   | 成績 |
+|------+------+------|
+| <l>  | <l>  |  <r> |
+| 田中 | 一郎 |  7.5 |
+| 山田 | 太郎 |    2 |
+
+
+*** サブサブセクション
+
+#+LATEX: \jalipsum[12]{wagahai}
+
+- 語 :: 定義
+- 概念 :: 説明
+- アイデア :: 文章
+
+*** サブサブセクション
+
+#+LATEX: \jalipsum[13]{wagahai}
+
+
+#+ATTR_LATEX: :options [noitemsep]
+1. 番号つきリストの項目1
+2. 番号つきリストの項目2
+3. 番号つきリストの項目3
+
+*** サブサブセクション
+
+#+LATEX: \jalipsum[14]{wagahai}
+
+** サブセクション
+
+#+LATEX: \jalipsum[15-18]{wagahai}
+
+
+* 謝辞
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+#+LATEX: \addcontentsline{toc}{section}{謝辞}
+
+すべての魚たちに感謝[cite:@Smith:2012qr; @日本:2025ab; @Figueredo:2009dg]。
+
+
+#+PRINT_BIBLIOGRAPHY: 

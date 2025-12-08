@@ -1,0 +1,51 @@
+# Class and class options
+#+LATEX_CLASS: SelfArxJa
+#+LATEX_CLASS_OPTIONS: [fleqn,10pt]
+
+# babel 
+#+LATEX_HEADER: \usepackage[french,english,japanese]{babel}
+
+# Colmuns
+#+LATEX_HEADER: \setlength{\columnsep}{0.55cm}
+#+LATEX_HEADER: \setlength{\fboxrule}{0.75pt}
+
+# Colors
+#+LATEX_HEADER: \definecolor{color1}{RGB}{0,0,90} 
+#+LATEX_HEADER: \definecolor{color2}{RGB}{0,20,20}
+
+# Hyperlinks
+#+LATEX_HEADER: \usepackage{hyperref} 
+#+LATEX_HEADER: \urlstyle{same}
+
+#+LATEX_HEADER: \hypersetup{
+#+LATEX_HEADER: 	hidelinks,
+#+LATEX_HEADER: 	colorlinks,
+#+LATEX_HEADER: 	breaklinks=true,
+#+LATEX_HEADER: 	urlcolor=color2,
+#+LATEX_HEADER: 	citecolor=color1,
+#+LATEX_HEADER: 	linkcolor=color1,
+#+LATEX_HEADER: 	bookmarksopen=false,
+#+LATEX_HEADER: 	pdftitle={Title},
+#+LATEX_HEADER: 	pdfauthor={Author},
+#+LATEX_HEADER: }
+
+# biblatex configuration
+#+LATEX_HEADER: \usepackage[ 
+#+LATEX_HEADER:  style=authoryear-comp,
+#+LATEX_HEADER:  backend=biber,
+#+LATEX_HEADER:  giveninits=true,
+#+LATEX_HEADER:  isbn=false,
+#+LATEX_HEADER:  url=false,
+#+LATEX_HEADER:  maxcitenames=2,
+#+LATEX_HEADER:  maxbibnames=99
+#+LATEX_HEADER:  ]{biblatex-japanese}
+
+# Keyword name
+#+LATEX_HEADER: \newcommand{\keywordname}{Keywords}
+
+# Japanese captions customization
+#+LATEX_HEADER: \addto\captionsjapanese{%
+#+LATEX_HEADER: \renewcommand{\abstractname}{要約}%
+#+LATEX_HEADER: \renewcommand{\refname}{引用文献}%
+#+LATEX_HEADER: }
+

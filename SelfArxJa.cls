@@ -1,7 +1,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Stylish Article (Japanese Edition)
 % Class File
-% Version 1.0 (2025-12-07)
+% Version 1.1 (2025-12-08)
 %
 % Based on SelfArx template from:
 % http://www.LaTeXTemplates.com
@@ -61,9 +61,9 @@
 \RequirePackage{fontspec}
 \RequirePackage{unicode-math}
 
-\setmainfont{TeX Gyre Pagella} 
-\setsansfont{TeX Gyre Heros}   
-\setmonofont{TeX Gyre Cursor}  
+\setmainfont{TeX Gyre Pagella} % Palatinoクローン（本文）
+\setsansfont{TeX Gyre Heros}   % Helveticaクローン（サンセリフ）
+\setmonofont{TeX Gyre Cursor}  % Courierクローン（等幅）
 \setmathfont{TeX Gyre Pagella Math} % Palatino数式フォント
 
 % Japanese fonts
@@ -108,7 +108,7 @@
 % Headers
 \lhead{}
 \chead{}
-\rhead{\small\sffamily\bfseries\@PaperTitle\ --- \thepage/\pageref{LastPage}}
+\rhead{\small\sffamily\bfseries\@ShortTitle\ --- \thepage/\pageref{LastPage}}
 
 % Footers
 \lfoot{}
@@ -227,7 +227,7 @@
 %	ABSTRACT AND AUTHOR FRAME
 %----------------------------------------------------------------------------------------
 
-\newcommand{\PaperTitle}[1]{\def\@PaperTitle{#1}}
+\newcommand{\ShortTitle}[1]{\def\@ShortTitle{#1}}
 \newcommand{\Archive}[1]{\def\@Archive{#1}}
 \newcommand{\Authors}[1]{\def\@Authors{#1}}
 \newcommand{\JournalInfo}[1]{\def\@JournalInfo{#1}}
@@ -242,7 +242,7 @@
 		\vskip-36pt%
 		{\raggedleft\small\sffamily\bfseries\@JournalInfo\\\@Archive\par}%
 		\vskip20pt%
-		{\raggedright\color{color1}\sffamily\bfseries\fontsize{20}{25}\selectfont \@PaperTitle\par}%
+		{\raggedright\color{color1}\sffamily\bfseries\fontsize{20}{25}\selectfont \@title\par}%
 		\vskip10pt%
 		{\raggedright\color{color1}\sffamily\fontsize{12}{16}\selectfont \@Authors\par}%
 		\vskip18pt%

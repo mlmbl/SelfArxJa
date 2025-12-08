@@ -3,6 +3,7 @@
 
 LaTeX templates にある [[https://www.latextemplates.com/template/stylish-article][Stylish Article]] をもとに、ltjsarticle を親クラスとし、用紙を letter size から A4サイズに変更するなど、日本語の article の出力に対応しました。
 
+また、org ファイルから org-latex-export を用いて出力するための =org-latex-class= のサンプルや =setupfile= も作成しました。
 
 ** インストール
 - 必要条件

@@ -1,0 +1,17 @@
+Emacs初期化ファイルに以下を追加する。
+
+NAME: SelfArxJaクラス
+#+BEGIN_SRC emacs-lisp
+  ;; SelfArxJaクラス
+  (add-to-list 'org-latex-classes
+  	     '("SelfArxJa"
+  	       "\\documentclass{SelfArxJa}
+  [NO-DEFAULT-PACKAGES]
+  [NO-PACKAGES]
+  [EXTRA]"
+  	       ("\\section{%s}" . "\\section*{%s}")
+                 ("\\subsection{%s}" . "\\subsection*{%s}")
+                 ("\\subsubsection{%s}" . "\\subsubsection*{%s}")
+                 ("\\paragraph{%s}" . "\\paragraph*{%s}")
+                 ("\\subparagraph{%s}" . "\\subparagraph*{%s}")))
+#+END_SRC

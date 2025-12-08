@@ -1,0 +1,172 @@
+% Created 2025-12-08 月 17:18
+% Intended LaTeX compiler: lualatex
+\documentclass[fleqn,10pt]{SelfArxJa}
+\usepackage[french, english, japanese, ]{babel}
+\setlength{\columnsep}{0.55cm}
+\setlength{\fboxrule}{0.75pt}
+\definecolor{color1}{RGB}{0,0,90}
+\definecolor{color2}{RGB}{0,20,20}
+\usepackage{hyperref}
+\urlstyle{same}
+\hypersetup{
+hidelinks,
+colorlinks,
+breaklinks=true,
+urlcolor=color2,
+citecolor=color1,
+linkcolor=color1,
+bookmarksopen=false,
+pdftitle={Title},
+pdfauthor={Author},
+}
+\usepackage[
+style=authoryear-comp,
+backend=biber,
+giveninits=true,
+isbn=false,
+url=false,
+maxcitenames=2,
+maxbibnames=99
+]{biblatex-japanese}
+\newcommand{\keywordname}{Keywords}
+\addto\captionsjapanese{%
+\renewcommand{\abstractname}{要約}%
+\renewcommand{\refname}{引用文献}%
+}
+\usepackage{bxjalipsum}
+\JournalInfo{日本語論文誌, Vol. 20, No. 1, 1-5, 2025}
+\Archive{追加の記載事項}
+\ShortTitle{短縮表題}
+\Authors{山田太郎\textsuperscript{1}*, 山田花子\textsuperscript{2}}
+\affiliation{\textsuperscript{1}\textit{某大学某学部某学科}}
+\affiliation{\textsuperscript{2}\textit{某大学某学部某学科}}
+\affiliation{*\textbf{Corresponding author}: yamada@tarou.ac.jp}
+\Keywords{Keyword1; Keyword2; Keyword3}
+\Abstract{青い雲が光の端をなぞるころ、街のざわめきは見えない階段を降りていく。誰も知らない約束が風の隙間に沈み、紙片のような記憶が灯の奥でゆれる。線路のように続く時間の影は、まだ名もない午後をそっと包み、指の先で夢の輪郭を探している。声を持たない鳥が空の下で瞬き、季節を忘れた花びらが水面を漂う。数え切れない瞬間が一つの息に重なり、やがて遠くで鳴る鐘が静かな空気を揺らす。その響きの中で、言葉は形を失い、記憶の波がひとつまたひとつと生まれて消えていく。}
+\author{山田太郎・山田花子}
+\date{\today}
+\title{論文のタイトル}
+\usepackage{biblatex}
+\addbibresource{./sample.bib}
+\addbibresource{~/Dropbox/1-bibliography/references.bib}
+\begin{document}
+
+\maketitle
+\setcounter{tocdepth}{3}
+\tableofcontents
+
+\thispagestyle{empty}
+\section*{はじめに}
+\label{sec:org44b10be}
+\addcontentsline{toc}{section}{はじめに}
+
+\jalipsum[1-3]{wagahai}
+
+そして、テキスト中に \(\cos\pi=-1\) とか \(\alpha\) などの数式をいれます\footnote{そして、テキスト中に \(\cos\pi=-1\) とか \(\alpha\) などの数式をいれます。}。
+\section{方法}
+\label{sec:org05ac5ff}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\linewidth]{Figures/view.jpg}
+\caption{\label{fig:org4d1e377}段組をまたぐ図}
+\end{figure*}
+
+\jalipsum[4]{wagahai}
+
+\[
+\cos^3 \theta =\frac{1}{4}\cos\theta+\frac{3}{4}\cos 3\theta
+\label{eq:refname2}
+\]
+
+\jalipsum[5]{wagahai}
+
+\begin{itemize}[noitemsep]
+\item リスト中の項目1
+\item リスト中の項目2
+\item リスト中の項目3
+\end{itemize}
+\subsection{サブセクション}
+\label{sec:org5e3458d}
+
+\jalipsum[6]{wagahai}
+\paragraph{段落}
+\label{sec:org37f9ce2}
+
+\jalipsum[7]{wagahai}
+\paragraph{段落}
+\label{sec:org1d358e0}
+
+\jalipsum[8]{wagahai}
+\subsection{サブセクション}
+\label{sec:orgb0cbe36}
+
+\jalipsum[9]{wagahai}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Figures/results.pdf}
+\caption{\label{fig:orgf4874f9}段組の中の図}
+\end{figure}
+
+
+図\ref{fig:orgf4874f9}を参照せよ。
+\section{結果と考察}
+\label{sec:orga3fabf0}
+
+\jalipsum[10]{wagahai}
+\subsection{サブセクション}
+\label{sec:orgfac49fd}
+
+\jalipsum[11]{wagahai}
+
+\begin{table}[hbt]
+\caption{\label{tab:org37b277c}成績表}
+\centering
+\begin{tabular}{llr}
+\toprule
+姓 & 名 & 成績\\
+\midrule
+田中 & 一郎 & 7.5\\
+山田 & 太郎 & 2\\
+\bottomrule
+\end{tabular}
+\end{table}
+\subsubsection{サブサブセクション}
+\label{sec:org9e3d19d}
+
+\jalipsum[12]{wagahai}
+
+\begin{description}
+\item[{語}] 定義
+\item[{概念}] 説明
+\item[{アイデア}] 文章
+\end{description}
+\subsubsection{サブサブセクション}
+\label{sec:org96049e7}
+
+\jalipsum[13]{wagahai}
+
+
+\begin{enumerate}[noitemsep]
+\item 番号つきリストの項目1
+\item 番号つきリストの項目2
+\item 番号つきリストの項目3
+\end{enumerate}
+\subsubsection{サブサブセクション}
+\label{sec:org57658d8}
+
+\jalipsum[14]{wagahai}
+\subsection{サブセクション}
+\label{sec:org5c928ab}
+
+\jalipsum[15-18]{wagahai}
+\section*{謝辞}
+\label{sec:org22f1f14}
+\addcontentsline{toc}{section}{謝辞}
+
+すべての魚たちに感謝\autocites{Smith:2012qr}[][]{日本:2025ab}[][]{Figueredo:2009dg}。
+
+
+\printbibliography
+\end{document}
